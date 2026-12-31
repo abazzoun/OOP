@@ -11,6 +11,7 @@ class Character(ABC):
 
     @abstractmethod
     def die(self) -> None:
+        """Your docstring for Method"""
         ...
 
 
@@ -23,6 +24,7 @@ class Stark(Character):
 
 
 def test() -> None:
+    """Test."""
     Ned = Stark("Ned")
     print(Ned.__dict__)
     print(Ned.is_alive)
